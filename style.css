@@ -1,0 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --cream-color: hsl(30, 38%, 92%);
+  --dark-color: hsl(212, 21%, 14%);
+  --white-color: hsl(0, 0%, 100%);
+  --grey-color: hsl(228, 12%, 48%);
+  --green-color1: hsl(158, 36%, 37%);
+  --green-color2: hsl(158, 42%, 18%);
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: var(--cream-color);
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+}
+#product {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 600px;
+  margin: 1rem;
+}
+img {
+  display: block;
+  max-width: 100%;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+.product-content {
+  background-color: var(--white-color);
+  padding: 2rem;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.category {
+  font-size: 13px;
+  letter-spacing: 4px;
+  color: var(--dark-color);
+  font-weight: 400;
+}
+h1 {
+  font-family: "Fraunces", serif;
+  font-size: 32px;
+  margin: 20px 0;
+  line-height: 1;
+  color: var(--dark-color);
+}
+p {
+  font-size: 14px;
+  color: var(--grey-color);
+  line-height: 1.6;
+  font-weight: 500;
+}
+.price {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+.discount-price {
+  font-size: 32px;
+  color: var(--green-color1);
+  font-family: "Fraunces", serif;
+  margin-right: 20px;
+  font-weight: 700;
+}
+button {
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  border: none;
+  background-color: var(--green-color1);
+  width: 100%;
+  border-radius: 8px;
+  font-weight: 700;
+  color: var(--white-color);
+  cursor: pointer;
+}
+button::before {
+  content: "";
+  background: url("images/icon-cart.svg");
+  width: 15px;
+  height: 16px;
+  margin-right: 10px;
+}
+@media (max-width: 700px) {
+  #product {
+    grid-template-columns: 1fr;
+  }
+  img {
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 0;
+  }
+  .product-content {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 0;
+  }
+}
